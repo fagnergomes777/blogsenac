@@ -1,0 +1,16 @@
+# Ignora dependências
+node_modules/
+
+# Ignora variáveis de ambiente
+.env
+
+# Ignora logs
+logs/
+*.log
+
+# Ignora arquivos de build
+dist/
+build/
+
+# Ignora uploads (se houver)
+uploads/
